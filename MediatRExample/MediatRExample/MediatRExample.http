@@ -1,0 +1,13 @@
+@MediatRExample_HostAddress = https://localhost:7207
+
+### MediaTR ile Yeni Ürün Ekleme Test Requesti
+POST {{MediatRExample_HostAddress}}/api/product
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Gaming Keyboard",
+  "price": 1999.90,
+  "stock": 25
+}
+###
